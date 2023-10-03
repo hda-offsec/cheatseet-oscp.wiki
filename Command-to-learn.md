@@ -81,5 +81,8 @@ nmap -sT -sU -Pn -vvv -p- -sV target
 
 nmap -Pn -sS -vvv -p- -sV -version-all target
 
+Fuzzing
+wfuzz -u http://target/FUZZ /usr/share/dirbuster/wordlists/directory-list-2.3-medium.txt s (Utiliser seclist > web content)
+
 
 Use > Google Dorks
