@@ -80,6 +80,7 @@ Command full port TCP & UDP
 nmap -sT -sU -Pn -vvv -p- -sV target
 
 nmap -Pn -sS -vvv -p- -sV -version-all target
+sudo nmap -sV --script "vuln" target 
 
 Fuzzing
 wfuzz -u http://target/FUZZ /usr/share/dirbuster/wordlists/directory-list-2.3-medium.txt --hc 404 (Utiliser seclist > web content)
