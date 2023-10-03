@@ -79,7 +79,7 @@ nmap -sT -Pn -vvv -p- 300 -sV 192.168.215.16
 Command full port TCP & UDP
 nmap -sT -sU -Pn -vvv -p- -sV target
 
-
+nmap -Pn -sS -vvv -p- -sV -version-all target
 
 
 Use > Google Dorks
