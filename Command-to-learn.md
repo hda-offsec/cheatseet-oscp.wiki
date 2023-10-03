@@ -70,7 +70,14 @@ Nmap a une database port : /usr/share/nmap/nmap-services
 Header Script : 
 nmap --script http-headers target
 
+Commande préconisée : 
+Top port 300
 
+
+Commande full port TCP
+nmap -sT -Pn -vvv -p- 300 -sV 192.168.215.16
+Command full port TCP & UDP
+nmap -sT -sU -Pn -vvv -p- -sV target
 
 
 
