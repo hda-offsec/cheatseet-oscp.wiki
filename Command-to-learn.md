@@ -101,8 +101,7 @@ gobuster dir -u http://target -w /usr/share/seclists/Discovery/Web-Content/commo
 
 
 
-
-SQLi
+**SQLi**
 select system_user();
 select version ();
 show databases;
