@@ -106,3 +106,4 @@ SQLi
 select system_user();
 select version ();
 show databases;
+SELECT user, authentication_string FROM mysql.user WHERE user = 'USERNAME'; (username : leon par exemple).
