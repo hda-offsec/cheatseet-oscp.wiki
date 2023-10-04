@@ -110,3 +110,6 @@ SELECT user, authentication_string FROM mysql.user WHERE user = 'USERNAME'; (use
 
 Impacket (Client Kali pour se connecter)
 impacket-mssqlclient Administrator:Lab123@iptarget -windows-auth 
+
+SELECT @@version; (gathering info system version).
+SELECT name FROM sys.databases; (Affiche toutes les tables).
