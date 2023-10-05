@@ -115,3 +115,8 @@ SELECT name FROM sys.databases; (Affiche toutes les databases). master , tempdb 
 
 SELECT * FROM namedatabase.information_schema.tables; (affiche les tables)
 select * from namedatabase.dbo.users; (affiche les users)
+
+
+
+exiftool -a -u brochure.pdf 
+-a pour afficher les balises dupliquées et -u pour afficher les balises inconnues 
