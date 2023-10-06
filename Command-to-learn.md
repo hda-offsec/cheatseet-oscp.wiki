@@ -1,5 +1,8 @@
 Welcome to the cheatseet-oscp wiki!
 
+xfreerdp 
+xfreerdp /u: username /p: password /v: ip_address.
+
 Information Gathering
 
 **Enumération DNS** (Entry)
