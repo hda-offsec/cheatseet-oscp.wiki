@@ -1,12 +1,12 @@
 Command line for nmap 
 
 ------------------------
-TCP _(scan de port top ports)_
+TCP _(scan tcp top ports xxx)_
 ------------------------
 * nmap -sT -Pn -vvv --top-ports 300 -sV
 
 ------------------------
-UDP _(scan udp top port)_
+UDP _(scan udp top port xxx)_
 ------------------------
 * nmap -sU -Pn -vvv --top-ports 100 -sV --version-all
 
