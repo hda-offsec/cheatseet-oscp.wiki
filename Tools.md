@@ -1,1 +1,4 @@
-Test1
+sudo apt install seclists
+extension wapalizer foxyproxy
+nmapautomator
+autorecon
