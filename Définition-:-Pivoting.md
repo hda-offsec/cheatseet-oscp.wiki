@@ -1,3 +1,0 @@
-Lorsque nous passons d'une machine à une autre sur le même réseau, nous appelons cela le pivotement.
-
-Action d'un attaquant passant d'un système compromis à un ou plusieurs autres systèmes au sein de la même organisation ou d'autres organisations. Le pivotement est fondamental pour le succès des attaques avancées par menaces persistantes (APT). Les relations de confiance SSH peuvent plus facilement permettre à un attaquant de pivoter.
