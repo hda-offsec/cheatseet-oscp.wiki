@@ -20,3 +20,9 @@ Fonctionnement :
 Envoie un paquet TCP avec uniquement l'indicateur ACK (acknowledgment).
 Ne tente pas d'établir une nouvelle connexion, mais semble faire partie d'une connexion déjà existante.
 Si le port est fermé ou ouvert, l'hôte répond généralement avec un paquet RST (reset).
+
+Scan furtif nmap ids, ips evasion
+
+sudo nmap -sSU -f --scan-delay 500ms -D RND:10 -g 53 --script=dns-service-discovery,dns-nsid -v -T2 -p 53 TARGET
+
+sudo nmap -sA -f --scan-delay 500ms -D RND:10 -g 53 -O -v -T2 -p 80 --script http-headers TARGET
