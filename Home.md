@@ -7,18 +7,18 @@ Cet espace centralise toutes tes notes, commandes, outils et méthodologies pour
 
 ## 📋 Sommaire rapide
 
-- [[Commandes à connaître](https://github.com/hda-offsec/cheatseet-oscp/wiki/Home/Command-to-learn)](Command-to-learn)
-- [[Outils OSCP](https://github.com/hda-offsec/cheatseet-oscp/wiki/Home/Oscp-tools)](Oscp-tools)
-- [[Checklist Pentest](https://github.com/hda-offsec/cheatseet-oscp/wiki/Home/Pentest-Checklist)](Pentest-Checklist)
-- [[Checklist Linux](https://github.com/hda-offsec/cheatseet-oscp/wiki/Home/Pentest-Checklist-Linux)](Pentest-Checklist-Linux)
-- [[Checklist Windows](https://github.com/hda-offsec/cheatseet-oscp/wiki/Home/Pentest-Checklist-Windows)](Pentest-Checklist-Windows)
-- [[Checklist avec commandes (en cours)](https://github.com/hda-offsec/cheatseet-oscp/wiki/Home/Pentest-Checklist-with-Command-(in-progress))](Pentest-Checklist-with-Command-(in-progress))
-- [[Scan NMAP](https://github.com/hda-offsec/cheatseet-oscp/wiki/Home/Scan-with-NMAP)](Scan-with-NMAP)
-- [[Méthodes de scan TCP (Nmap)](https://github.com/hda-offsec/cheatseet-oscp/wiki/Home/M%C3%A9thodes-de-scan-TCP-de-Nmap)](Méthodes-de-scan-TCP-de-Nmap)
-- [[Gobuster](https://github.com/hda-offsec/cheatseet-oscp/wiki/Home/Gobuster)](Gobuster)
-- [[LFI (Local File Inclusion)](https://github.com/hda-offsec/cheatseet-oscp/wiki/Home/LFI)](LFI)
-- [[WPScan – WordPress](https://github.com/hda-offsec/cheatseet-oscp/wiki/Home/wpscan-all)](wpscan-all)
-- [[Autres outils](https://github.com/hda-offsec/cheatseet-oscp/wiki/Home/Tools)](Tools)
+- [[Commandes à connaître](https://github.com/hda-offsec/cheatseet-oscp/wiki/Command-to-learn)](https://github.com/hda-offsec/cheatseet-oscp/wiki/Command-to-learn)
+- [[Outils OSCP](https://github.com/hda-offsec/cheatseet-oscp/wiki/Oscp-tools)](https://github.com/hda-offsec/cheatseet-oscp/wiki/Oscp-tools)
+- [[Checklist Pentest](https://github.com/hda-offsec/cheatseet-oscp/wiki/Pentest-Checklist)](https://github.com/hda-offsec/cheatseet-oscp/wiki/Pentest-Checklist)
+- [[Checklist Linux](https://github.com/hda-offsec/cheatseet-oscp/wiki/Pentest-Checklist-Linux)](https://github.com/hda-offsec/cheatseet-oscp/wiki/Pentest-Checklist-Linux)
+- [[Checklist Windows](https://github.com/hda-offsec/cheatseet-oscp/wiki/Pentest-Checklist-Windows)](https://github.com/hda-offsec/cheatseet-oscp/wiki/Pentest-Checklist-Windows)
+- [[Checklist avec commandes (en cours)](https://github.com/hda-offsec/cheatseet-oscp/wiki/Pentest-Checklist-with-Command-(in-progress))](https://github.com/hda-offsec/cheatseet-oscp/wiki/Pentest-Checklist-with-Command-(in-progress))
+- [[Scan NMAP](https://github.com/hda-offsec/cheatseet-oscp/wiki/Scan-with-NMAP)](https://github.com/hda-offsec/cheatseet-oscp/wiki/Scan-with-NMAP)
+- [[Méthodes de scan TCP (Nmap)](https://github.com/hda-offsec/cheatseet-oscp/wiki/M%C3%A9thodes-de-scan-TCP-de-Nmap)](https://github.com/hda-offsec/cheatseet-oscp/wiki/Méthodes-de-scan-TCP-de-Nmap)
+- [[Gobuster](https://github.com/hda-offsec/cheatseet-oscp/wiki/Gobuster)](https://github.com/hda-offsec/cheatseet-oscp/wiki/Gobuster)
+- [[LFI (Local File Inclusion)](https://github.com/hda-offsec/cheatseet-oscp/wiki/LFI)](https://github.com/hda-offsec/cheatseet-oscp/wiki/LFI)
+- [[WPScan – WordPress](https://github.com/hda-offsec/cheatseet-oscp/wiki/wpscan-all)](https://github.com/hda-offsec/cheatseet-oscp/wiki/wpscan-all)
+- [[Autres outils](https://github.com/hda-offsec/cheatseet-oscp/wiki/Tools)](https://github.com/hda-offsec/cheatseet-oscp/wiki/Tools)
 
 ---
 
