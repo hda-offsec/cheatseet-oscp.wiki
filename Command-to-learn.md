@@ -259,4 +259,3 @@ Connexion à un serveur RDP (Windows Remote Desktop) :
 ---
 
 *Bonne préparation et bon pentest !*  
-N’hésite pas à enrichir cette page avec tes propres trouvailles et techniques.
