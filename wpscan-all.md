@@ -1,1 +1,0 @@
-wpscan --url https://TARGET --disable-tls-checks --random-user-agent --enumerate vt --enumerate u --plugins-detection aggressive --plugins-version-detection aggressive --themes-detection aggressive --detection-mode aggressive --api-token TOKEN --force --wp-content-dir newcontentdir --wp-plugins-dir newcontentdir/apps
